@@ -1,0 +1,133 @@
+/*body{
+    font-family: 'poppins',sans-serif;
+    margin: 0;
+    font-size: xx-large;
+    background: linear-gradient(135deg, #1f1f1f, #2c2c2c);
+    color: #f5f5f5;
+}
+
+h1 {
+    color: aquamarine;
+    text-align: center;
+    font-size: 42px;
+    letter-spacing: 2px;
+    text-decoration: underline;
+}
+
+p {
+    text-align: center;
+    text-decoration: underline;
+}
+h2 {
+    text-align: start;
+    text-decoration: underline;
+}
+h3 {
+    text-align: start;
+    text-decoration: underline;
+}
+*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #1f1f1f, #2c2c2c);
+    color: #f5f5f5;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background-color: #111;
+    position: sticky;
+    top: 0;
+    text-decoration: underline;
+}
+
+.logo {
+    color: aquamarine;
+    font-size: 24px;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: aquamarine;
+}
+
+/* SECTIONS */
+.section {
+    width: 80%;
+    margin: 50px auto;
+    padding: 25px;
+    background-color: #3a3a3a;
+    border-radius: 15px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+}
+
+.section ul {
+    margin-top: 15px;
+}
+
+.section li {
+    margin-bottom: 8px;
+}
+
+h1, h2 {
+    color: aquamarine;
+}
+
+.subtitle {
+    margin-top: 10px;
+    font-size: 18px;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 25px;
+    background-color: aquamarine;
+    color: black;
+    text-decoration: none;
+    border-radius: 25px;
+}
+
+.btn:hover {
+    background-color: #00c9a7;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        margin-top: 10px;
+    }
+
+    .section {
+        width: 95%;
+    }
+}
+html {
+    scroll-behavior: smooth;
+}
